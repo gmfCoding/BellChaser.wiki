@@ -1,6 +1,9 @@
 Welcome to the BellChaser wiki!
 
 Controls `WASD` movement and hold `right-click` for looking.
+`E/F` for door and elevators respectively.
+
+\*\* This may be changed to a context pi-menu with buttons according to the surroundings.
 
 Main premise:
 Players that have The Bell must hide from all other players, if they're found they lose.
