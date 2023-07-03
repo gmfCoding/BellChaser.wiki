@@ -6,7 +6,11 @@ Controls `WASD` movement and hold `right-click` for looking.
 
 \*\* This may be changed to a context pi-menu with buttons according to the surroundings.
 
+`left-click` for tagging players.
+
+
 Main premise:
+
 Players that have The Bell must hide from all other players, if they're found they lose.
 
 ## Ideas:
