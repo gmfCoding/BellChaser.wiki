@@ -2,7 +2,7 @@ Welcome to the BellChaser wiki!
 
 Controls `WASD` movement and hold `right-click` for looking.
 
-`E/F` for door and elevators respectively.
+`E/F` for doors and elevators respectively.
 
 \*\* This may be changed to a context pi-menu with buttons according to the surroundings.
 
